@@ -28,10 +28,11 @@
 Welcome to my GitHub profile! I’m a frontend developer focused on creating impactful projects and contributing to the open-source community.
 </br>
 Here, you'll find projects demonstrating my expertise.
-
+<!-- 
 <a href="https://giphy.com/gifs/animated-hello-waving-bcKmIWkUMCjVm">
   <img src="https://media.giphy.com/media/bcKmIWkUMCjVm/giphy.gif" width="300" height="200" alt="Hello Waving" />
-</a>
+</a> -->
+[![reindeer](https://kangchainx.github.io/github-christmas-kit/assets/svg/reindeer.svg)](https://kangchainx.github.io/github-christmas-kit)
 
 
 #

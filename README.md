@@ -55,16 +55,21 @@ Here, you'll find projects demonstrating my expertise.
 </div>
 <br>
 
-<h3 style="margin-top: 20px;">⚡Github Stats</h3> <!-- Adjust margin here -->
+<!-- <h3 style="margin-top: 20px;">⚡Github Stats</h3> 
 <p float="left">
 <img src="https://github-readme-stats.vercel.app/api?username=Aradhya-005&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&token=YOUR_GITHUB_TOKEN" style="width: 48%;" />
 </p>
 
 <p>
   <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Aradhya-005&theme=tokyonight&hide_border=true" alt="Aradhya-005" />
-</p>
+</p> -->
 
-<br>
+<!-- <br> --> 
+<img src="output/bonsai-growth.gif"
+     width="384"
+     alt="My GitHub Bonsai Tree" />
+
+</div>
 
 #
 <h3 align="left">let's connect</h3>

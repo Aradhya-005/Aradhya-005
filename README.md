@@ -66,10 +66,8 @@ Here, you'll find projects demonstrating my expertise.
 
 <!-- <br> --> 
 <img src="output/bonsai-growth.gif"
-     width="384"
+     width="200"
      alt="My GitHub Bonsai Tree" />
-
-</div>
 
 #
 <h3 align="left">let's connect</h3>

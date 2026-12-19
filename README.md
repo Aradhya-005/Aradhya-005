@@ -33,7 +33,7 @@ Here, you'll find projects demonstrating my expertise.
   <img src="https://media.giphy.com/media/bcKmIWkUMCjVm/giphy.gif" width="300" height="200" alt="Hello Waving" />
 </a> -->
 [![reindeer](https://kangchainx.github.io/github-christmas-kit/assets/svg/reindeer.svg)](https://kangchainx.github.io/github-christmas-kit)
-
+[![snowman](https://kangchainx.github.io/github-christmas-kit/assets/svg/snowman.svg)](https://kangchainx.github.io/github-christmas-kit)
 
 #
 <br>
